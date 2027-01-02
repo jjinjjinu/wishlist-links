@@ -1,16 +1,16 @@
 {
- "generatedAt": "2027-01-02T19:20:09+09:00",
- "generatedLabel": "2027-01-02 19:20 KST",
+ "generatedAt": "2027-01-02T19:46:10+09:00",
+ "generatedLabel": "2027-01-02 19:46 KST",
  "sourceName": "일정 기록 · 정보 수집 · 위시리스트",
  "counts": {
-  "liveItems": 104,
-  "duplicates": 18,
-  "items": 86,
-  "links": 133,
-  "uniqueUrls": 130,
-  "itemsWithLinks": 79,
+  "liveItems": 102,
+  "duplicates": 15,
+  "items": 87,
+  "links": 134,
+  "uniqueUrls": 131,
+  "itemsWithLinks": 80,
   "itemsWithoutLinks": 7,
-  "open": 77,
+  "open": 78,
   "done": 6,
   "ignored": 3,
   "rated": 0
@@ -107,6 +107,7 @@
   "https://drskinbuilders.co.kr/index.html",
   "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1350270",
   "https://kr.hprt.com/Product/Mini-A4-Printer-MT610-MT610-Pro.html",
+  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
   "https://www.fashionplus.co.kr/goods/detail/432577326",
   "https://hottracks.kyobobook.co.kr/gift/detail/S000221957916",
   "https://monfood.co.kr/main",
@@ -1917,6 +1918,32 @@
      "platform": "HPRT 공식",
      "rank": "2순위",
      "label": "HPRT 공식"
+    }
+   ]
+  },
+  {
+   "id": "w_mybqod7i_2_2yu",
+   "name": "롯데웰푸드 동글동글 볼비엔나 1kg 냉장",
+   "cat": "사고 싶은 것",
+   "genre": "식품",
+   "price": 24800,
+   "kind": "쇼핑",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#소시지",
+    "#요리"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "desc": "롯데웰푸드 동글동글 볼비엔나 1kg 냉장. 쿠팡 24,800원(정가 33,000원 · 쿠폰 전 25,800원 · 무료배송).",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
+     "platform": "쿠팡",
+     "rank": "",
+     "label": "쿠팡"
     }
    ]
   },
