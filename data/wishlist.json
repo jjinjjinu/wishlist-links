@@ -1,17 +1,17 @@
 {
- "generatedAt": "2027-01-02T12:09:56+09:00",
- "generatedLabel": "2027-01-02 12:09 KST",
+ "generatedAt": "2027-01-02T19:01:53+09:00",
+ "generatedLabel": "2027-01-02 19:01 KST",
  "sourceName": "일정 기록 · 정보 수집 · 위시리스트",
  "counts": {
-  "liveItems": 73,
-  "duplicates": 6,
-  "items": 67,
-  "links": 104,
-  "uniqueUrls": 102,
-  "itemsWithLinks": 61,
+  "liveItems": 77,
+  "duplicates": 8,
+  "items": 69,
+  "links": 108,
+  "uniqueUrls": 106,
+  "itemsWithLinks": 63,
   "itemsWithoutLinks": 6,
-  "open": 59,
-  "done": 5,
+  "open": 60,
+  "done": 6,
   "ignored": 3,
   "rated": 0
  },
@@ -116,8 +116,12 @@
   "https://drskinbuilders.co.kr/index.html",
   "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1350270",
   "https://kr.hprt.com/Product/Mini-A4-Printer-MT610-MT610-Pro.html",
-  "https://dailyshot.co/m/item/33122",
-  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189"
+  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
+  "https://www.fashionplus.co.kr/goods/detail/432577326",
+  "https://hottracks.kyobobook.co.kr/gift/detail/S000221957916",
+  "https://monfood.co.kr/main",
+  "https://wtable.co.kr/products/63149",
+  "https://soltice.kr/product/%EC%86%94%ED%8B%B0%EC%8A%A4-%EC%A0%84%EB%A6%BD%EC%84%A0-%ED%94%84%EB%A1%9C%ED%85%8D%EC%85%98-%ED%8F%AC-%EB%A7%A8/120/"
  ],
  "items": [
   {
@@ -2027,32 +2031,6 @@
    ]
   },
   {
-   "id": "w_mybqod7h_1_tue",
-   "name": "조지 T. 스태그(George T. Stagg) 켄터키 스트레이트 버번 위스키 750ml",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 2046000,
-   "kind": "쇼핑",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#위스키",
-    "#주류"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "조지 T. 스태그 켄터키 스트레이트 버번 위스키 750ml(68.25% ABV · 136.5 Proof · Uncut/Unfiltered). 데일리샷 2,046,000원 · 와인앤모어 참고가 2,590,000원.",
-   "links": [
-    {
-     "url": "https://dailyshot.co/m/item/33122",
-     "platform": "데일리샷",
-     "rank": "",
-     "label": "데일리샷"
-    }
-   ]
-  },
-  {
    "id": "w_mybqod7i_2_2yu",
    "name": "롯데웰푸드 동글동글 볼비엔나 1kg 냉장",
    "cat": "사고 싶은 것",
@@ -2075,6 +2053,105 @@
      "platform": "쿠팡",
      "rank": "",
      "label": "쿠팡"
+    }
+   ]
+  },
+  {
+   "id": "w_mye927lz_0_4e5",
+   "name": "네이처생활건강 산양유 초유 올인원단백질 츄어블 (1,500mg×30정)",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 9900,
+   "kind": "쇼핑",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#단백질",
+    "#산양유",
+    "#영양제",
+    "#츄어블",
+    "#건강식품"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "네이처생활건강 산양유 초유 올인원단백질 츄어블 1,500mg×30정. 60% 할인가 9,900원(정가 25,000원) · 패션플러스 6,210원(쿠폰가·무료배송) · 핫트랙스 7,900원.",
+   "links": [
+    {
+     "url": "https://www.fashionplus.co.kr/goods/detail/432577326",
+     "platform": "패션플러스",
+     "rank": "",
+     "label": "패션플러스"
+    },
+    {
+     "url": "https://hottracks.kyobobook.co.kr/gift/detail/S000221957916",
+     "platform": "핫트랙스",
+     "rank": "",
+     "label": "핫트랙스"
+    }
+   ]
+  },
+  {
+   "id": "w_mye927lz_1_ocr",
+   "name": "[주문폭주] 특수부위 프리미엄 쫀삼겹 500g (월간푸드)",
+   "cat": "사고 싶은 것",
+   "genre": "식품",
+   "price": 5900,
+   "kind": "쇼핑",
+   "status": "done",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#삼겹살",
+    "#쫀삼겹",
+    "#돼지고기",
+    "#고기",
+    "#구이용"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "특수부위 프리미엄 쫀삼겹 500g. 행사가 5,900원(배송비 4,000원) · 우리의식탁 흑돼지 쫀삼겹 500g 5,900원.",
+   "links": [
+    {
+     "url": "https://monfood.co.kr/main",
+     "platform": "월간푸드",
+     "rank": "",
+     "label": "월간푸드"
+    },
+    {
+     "url": "https://wtable.co.kr/products/63149",
+     "platform": "우리의식탁",
+     "rank": "",
+     "label": "우리의식탁"
+    }
+   ]
+  },
+  {
+   "id": "w_mye927lz_2_9cj",
+   "name": "솔티스 전립선 프로텍션 포 맨 (700mg×20정)",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 17900,
+   "kind": "쇼핑",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#전립선",
+    "#영양제",
+    "#남성건강",
+    "#솔티스",
+    "#건강식품"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "솔티스 전립선 프로텍션 포 맨 700mg×20정. 비밀특가 55% 17,900원(정가 39,900원) · 공식몰 일반가 19,900원(배송비 3,000원, 5만원 이상 무료).",
+   "links": [
+    {
+     "url": "https://soltice.kr/product/%EC%86%94%ED%8B%B0%EC%8A%A4-%EC%A0%84%EB%A6%BD%EC%84%A0-%ED%94%84%EB%A1%9C%ED%85%8D%EC%85%98-%ED%8F%AC-%EB%A7%A8/120/",
+     "platform": "솔티스",
+     "rank": "",
+     "label": "솔티스"
     }
    ]
   }
