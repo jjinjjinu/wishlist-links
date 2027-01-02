@@ -1,16 +1,16 @@
 {
- "generatedAt": "2027-01-02T19:01:53+09:00",
- "generatedLabel": "2027-01-02 19:01 KST",
+ "generatedAt": "2027-01-02T19:20:09+09:00",
+ "generatedLabel": "2027-01-02 19:20 KST",
  "sourceName": "일정 기록 · 정보 수집 · 위시리스트",
  "counts": {
-  "liveItems": 77,
-  "duplicates": 8,
-  "items": 69,
-  "links": 108,
-  "uniqueUrls": 106,
-  "itemsWithLinks": 63,
-  "itemsWithoutLinks": 6,
-  "open": 60,
+  "liveItems": 104,
+  "duplicates": 18,
+  "items": 86,
+  "links": 133,
+  "uniqueUrls": 130,
+  "itemsWithLinks": 79,
+  "itemsWithoutLinks": 7,
+  "open": 77,
   "done": 6,
   "ignored": 3,
   "rated": 0
@@ -49,18 +49,11 @@
   "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000178092",
   "https://brdy-official.com/product/%EB%B8%94%EB%A3%A8-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98/19",
   "https://smartstore.naver.com/mainlookstore/products/13790994412",
-  "https://tetocool.co.kr/product/5%EC%B0%A8-%EC%9E%AC%EC%9E%85%EA%B3%A0-%ED%85%8C%ED%86%A0%EC%BF%A8-%EA%B7%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4-%EC%89%90%EC%9D%B4%EB%B9%99-%EC%A0%A4/11/category/1/display/2/?icid=MAIN.product_listmain_1",
-  "https://stores.auction.co.kr/funnelmance",
-  "https://item.gmarket.co.kr/Item?goodscode=4898841571",
-  "https://item.gmarket.co.kr/Item?goodscode=4898938843",
   "https://axive-life.com/product/detail.html?product_no=21&cate_no=1&display_group=2",
   "https://in.naver.com/beautyfull_rozi",
   "https://www.diningcode.com/profile.php?rid=gly3kDEs7VTo",
   "https://www.siksinhot.com/P/1346211",
   "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%98%81%EB%8F%99%EA%B7%B8%EC%A7%91",
-  "https://one729.com/product/%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8-%EB%82%A8%EC%84%B1%EC%86%8D%EC%98%B7%EC%84%B8%ED%8A%B8-3%EC%9E%A5-%ED%95%9C%EC%84%B8%ED%8A%B8/27/category/1/display/3/?icid=MAIN.product_listmain_2",
-  "https://prod.danawa.com/info/?cate=18340233&pcode=12085367",
-  "https://prod.danawa.com/info/?cate=18340233&pcode=117149740",
   "https://www.29cm.co.kr/products/4287111",
   "https://www.fila.co.kr/products/1100fs262bd11x007472",
   "https://www.fila.co.kr/products/1100fs262bd11x007175",
@@ -107,8 +100,6 @@
   "https://www.trenbe.com/product/70660779",
   "https://web.croket.co.kr/seller/product/665418c5c24488828a2207f6",
   "https://kr.poizon.com/product/burberry-long-coat-578294402",
-  "https://smartstore.naver.com/s_sajangmall",
-  "https://www.meditherapy.co.kr/product/11-%ED%8A%B9%EB%B3%84-%ED%98%9C%ED%83%9D-100-%ED%99%98%EB%B6%88-%EA%B0%80%EB%8A%A5-%F0%9F%92%9A-%ED%8F%AC%EB%8B%88-pick-%F0%9F%92%9A-%ED%8F%AC%EC%8E%84%EB%9D%BC-%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%B8%94%EB%9F%AC-%EC%84%B8%EB%9F%BC/2232/",
   "https://item.gmarket.co.kr/Item?goodscode=4907226690",
   "https://sanitarium.co.kr/product/%EC%9E%90%EC%82%AC%EB%AA%B0-%EB%8B%A8%EB%8F%85-event-%EC%9C%84%ED%8A%B8%EB%B9%85%EC%8A%A4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-12kg/38/category/1/display/2/?icid=MAIN.product_listmain_1",
   "https://prod.danawa.com/info/?cate=16320337&pcode=105185375",
@@ -116,12 +107,45 @@
   "https://drskinbuilders.co.kr/index.html",
   "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1350270",
   "https://kr.hprt.com/Product/Mini-A4-Printer-MT610-MT610-Pro.html",
-  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
   "https://www.fashionplus.co.kr/goods/detail/432577326",
   "https://hottracks.kyobobook.co.kr/gift/detail/S000221957916",
   "https://monfood.co.kr/main",
   "https://wtable.co.kr/products/63149",
-  "https://soltice.kr/product/%EC%86%94%ED%8B%B0%EC%8A%A4-%EC%A0%84%EB%A6%BD%EC%84%A0-%ED%94%84%EB%A1%9C%ED%85%8D%EC%85%98-%ED%8F%AC-%EB%A7%A8/120/"
+  "https://soltice.kr/product/%EC%86%94%ED%8B%B0%EC%8A%A4-%EC%A0%84%EB%A6%BD%EC%84%A0-%ED%94%84%EB%A1%9C%ED%85%8D%EC%85%98-%ED%8F%AC-%EB%A7%A8/120/",
+  "https://dailyshot.co/m/item/33122",
+  "https://nsprotein.com/product/ns-%EC%9B%A8%EC%9D%B4%ED%8A%B8-%ED%94%84%EB%A1%9C%ED%8B%B4-%ED%81%AC%EB%9F%B0%EC%B9%98-2kg/290/",
+  "https://sungurum.com/",
+  "https://item.gmarket.co.kr/Item?goodscode=4690919246",
+  "https://www.coupang.com/vp/products/9562548052",
+  "https://fallcent.com/product/dyG4auwFIkKS0BiRUH8nyr1oWZxQb5XA/",
+  "https://brojec.com/shop_view/?idx=5",
+  "https://www.hemekolab.com/store/products/8989",
+  "https://www.wconcept.co.kr/Product/306725223",
+  "https://www.musinsa.com/products/4731132",
+  "https://www.11st.co.kr/products/9600798075",
+  "https://nsprotein.com/product/ns%ED%8F%AC%EB%8C%80%EC%9C%A0%EC%B2%AD-%EC%9B%A8%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%8B%B4-2kg/200/",
+  "https://latiti.co.kr/shop_view/?idx=168",
+  "https://latiti.co.kr/shop_view/?idx=1",
+  "https://www.coupang.com/vp/products/7854328743",
+  "https://m.nsprotein.com/product/detail.html?product_no=420",
+  "https://loezia.com/products/kit-sourcils-loezia",
+  "https://loezia.com/en/products/kit-sourcils-loezia",
+  "https://m.nsprotein.com/product/detail.html?product_no=369",
+  "https://ko.spsfurntiure.com/products/wall-mounted-foldable-desk-with-storage-shelf",
+  "https://www.coupang.com/vp/products/9704803215",
+  "https://www.coupang.com/vp/products/9581825629",
+  "https://m.place.naver.com/restaurant/11726718/home",
+  "https://tour.yangyang.go.kr/pub/yyfood.do",
+  "https://www.foodsitter.com/product/%ED%91%B8%EB%93%9C%EC%8B%9C%ED%84%B0-%EB%AC%B4%EC%84%A0-%EB%8B%A4%EC%9A%A9%EB%8F%84-%EC%A0%84%EB%8F%99-%EC%B1%84%EC%B9%BC-%EB%8B%A4%EC%A7%80%EA%B8%B0-%EB%A9%80%ED%8B%B0-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%84%9C-2%EC%84%B8%EB%8C%80/11/category/29/display/1/",
+  "https://www.coupang.com/vp/products/7706054332",
+  "https://reviewade.com/restaurant/573895",
+  "https://m.blog.naver.com/minglory/222908976908",
+  "https://timing.im/product/mwtGvQ6igca0jsAXP7Kgf2bz6pcGAZLOl-8iZuHeHM4",
+  "https://store.ohou.se/goods/3625137",
+  "https://timing.im/product/4QarM_0OadE6oFXG42Guy-oQyyurAezk9RHN21vYqEE",
+  "https://smartstore.naver.com/main/products/13983201239",
+  "https://www.coupang.com/vp/products/9747797927",
+  "https://www.coupang.com/vp/products/9708299670"
  ],
  "items": [
   {
@@ -702,50 +726,6 @@
    ]
   },
   {
-   "id": "w_p20261223_5",
-   "name": "테토쿨 그린 시카 쉐이빙 젤 250ml",
-   "cat": "사고 싶은 것",
-   "genre": "뷰티",
-   "price": 25000,
-   "kind": "item",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#면도",
-    "#스킨케어"
-   ],
-   "created": "2026-12-23",
-   "updated": "2026-12-28",
-   "desc": "그린 시카 쉐이빙 젤 250ml. 공식몰 25,000원(정가 49,000원) · G마켓 19,630원.",
-   "links": [
-    {
-     "url": "https://tetocool.co.kr/product/5%EC%B0%A8-%EC%9E%AC%EC%9E%85%EA%B3%A0-%ED%85%8C%ED%86%A0%EC%BF%A8-%EA%B7%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4-%EC%89%90%EC%9D%B4%EB%B9%99-%EC%A0%A4/11/category/1/display/2/?icid=MAIN.product_listmain_1",
-     "platform": "테토쿨 공식몰",
-     "rank": "2순위",
-     "label": "공식몰 [5차 재입고] 테토쿨 그린 시카 쉐이빙 젤 25,000원(정가 49,000원 · 배송비 3,000원, 40,000원 이상 무료 · 재고 있음)"
-    },
-    {
-     "url": "https://stores.auction.co.kr/funnelmance",
-     "platform": "옥션",
-     "rank": "",
-     "label": "공식 옥션 스토어(퍼널먼스) 25,000원 + 배송비 3,000원"
-    },
-    {
-     "url": "https://item.gmarket.co.kr/Item?goodscode=4898841571",
-     "platform": "G마켓",
-     "rank": "5순위",
-     "label": "G마켓 로채스토어 19,630원 쿠폰가(+배송비 3,500원)"
-    },
-    {
-     "url": "https://item.gmarket.co.kr/Item?goodscode=4898938843",
-     "platform": "G마켓",
-     "rank": "",
-     "label": "G마켓 한가을컴퍼니 20,600원(+배송비 3,500원)"
-    }
-   ]
-  },
-  {
    "id": "w_p20261223_6",
    "name": "액사이브(AXIVE) 펌프스윙 무선 배틀로프",
    "cat": "사고 싶은 것",
@@ -891,44 +871,6 @@
    "updated": "2026-12-25",
    "desc": "넷플릭스에서 볼 영화 “우리의 계절을 보는곳” 메모.",
    "links": []
-  },
-  {
-   "id": "w_my47fauf_b8gq",
-   "name": "캘빈클라인 남성속옷세트 3장 한세트",
-   "cat": "사고 싶은 것",
-   "genre": "의류",
-   "price": 64350,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#속옷",
-    "#패션"
-   ],
-   "created": "2026-12-26",
-   "updated": "2026-12-28",
-   "desc": "캘빈클라인 남성속옷 3장 세트. one729 19,800원(정품 여부 확인 권장) · 다나와 최저 44,870원~.",
-   "links": [
-    {
-     "url": "https://one729.com/product/%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8-%EB%82%A8%EC%84%B1%EC%86%8D%EC%98%B7%EC%84%B8%ED%8A%B8-3%EC%9E%A5-%ED%95%9C%EC%84%B8%ED%8A%B8/27/category/1/display/3/?icid=MAIN.product_listmain_2",
-     "platform": "one729",
-     "rank": "1순위",
-     "label": "one729.com 상품 상세 \"캘빈클라인 남성속옷세트 3장 한세트\" 19,800원 + 배송비 4,000원(100,000원 이상 무료)"
-    },
-    {
-     "url": "https://prod.danawa.com/info/?cate=18340233&pcode=12085367",
-     "platform": "다나와",
-     "rank": "",
-     "label": "NB4006-002 3개 세트 최저 44,870원 + 배송비 3,000원"
-    },
-    {
-     "url": "https://prod.danawa.com/info/?cate=18340233&pcode=117149740",
-     "platform": "다나와",
-     "rank": "",
-     "label": "NP2312O-UB1 코튼 3PK 최저 49,500원(무료배송)"
-    }
-   ]
   },
   {
    "id": "w_my47m5h0_0_oot",
@@ -1817,58 +1759,6 @@
    ]
   },
   {
-   "id": "w_my77oonw_3_aqm",
-   "name": "송사장 직화무뼈닭발 200g x 3봉 (총 600g)",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 24900,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#닭발",
-    "#안주"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-28",
-   "desc": "송사장 직화무뼈닭발 200g×3봉(600g). 24,900원 · 1팩 450kcal(단백질 39g) 냉동 밀키트.",
-   "links": [
-    {
-     "url": "https://smartstore.naver.com/s_sajangmall",
-     "platform": "네이버 스마트스토어",
-     "rank": "1순위",
-     "label": "네이버 스마트스토어 송사장스토어 — 상품 상세 직링크 미확인(12/28 네이버 접속 차단). 스토어"
-    }
-   ]
-  },
-  {
-   "id": "w_myb3fhdj_0_ovs",
-   "name": "메디테라피 포쎄라 리얼 비피다 블러 세럼 1+1 (30mL)",
-   "cat": "사고 싶은 것",
-   "genre": "뷰티",
-   "price": 28900,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#스킨케어",
-    "#피부관리"
-   ],
-   "created": "2026-12-31",
-   "updated": "2026-12-31",
-   "desc": "포쎄라 리얼 비피다 블러 세럼 1+1(30mL). 공식몰 28,900원(정가 51,800원·배송비 3,000원, 35,000원 이상 무료). 모공 블러 프라이머 세럼.",
-   "links": [
-    {
-     "url": "https://www.meditherapy.co.kr/product/11-%ED%8A%B9%EB%B3%84-%ED%98%9C%ED%83%9D-100-%ED%99%98%EB%B6%88-%EA%B0%80%EB%8A%A5-%F0%9F%92%9A-%ED%8F%AC%EB%8B%88-pick-%F0%9F%92%9A-%ED%8F%AC%EC%8E%84%EB%9D%BC-%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%B8%94%EB%9F%AC-%EC%84%B8%EB%9F%BC/2232/",
-     "platform": "메디테라피 공식몰",
-     "rank": "1순위",
-     "label": "28,900원 (정가 51,800원 44% 할인 · 배송비 3,000원, 35,000원↑ 무료)"
-    }
-   ]
-  },
-  {
    "id": "w_myb3fhdk_1_9yk",
    "name": "SMZ냄새제로 싱크대 배수구 커버 팝업 덮개 대구경 (스테인리스 1개)",
    "cat": "사고 싶은 것",
@@ -2031,32 +1921,6 @@
    ]
   },
   {
-   "id": "w_mybqod7i_2_2yu",
-   "name": "롯데웰푸드 동글동글 볼비엔나 1kg 냉장",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 24800,
-   "kind": "쇼핑",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#소시지",
-    "#요리"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "롯데웰푸드 동글동글 볼비엔나 1kg 냉장. 쿠팡 24,800원(정가 33,000원 · 쿠폰 전 25,800원 · 무료배송).",
-   "links": [
-    {
-     "url": "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
-     "platform": "쿠팡",
-     "rank": "",
-     "label": "쿠팡"
-    }
-   ]
-  },
-  {
    "id": "w_mye927lz_0_4e5",
    "name": "네이처생활건강 산양유 초유 올인원단백질 츄어블 (1,500mg×30정)",
    "cat": "사고 싶은 것",
@@ -2152,6 +2016,721 @@
      "platform": "솔티스",
      "rank": "",
      "label": "솔티스"
+    }
+   ]
+  },
+  {
+   "id": "w_mye927lz_3_y2r",
+   "name": "조지 T. 스태그(George T. Stagg) 켄터키 스트레이트 버번 위스키 750ml",
+   "cat": "사고 싶은 것",
+   "genre": "식품",
+   "price": 2046000,
+   "kind": "쇼핑",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#위스키",
+    "#주류",
+    "#버번",
+    "#조지티스태그",
+    "#희귀주류"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "조지 T. 스태그(George T. Stagg) 켄터키 스트레이트 버번 위스키 750ml(68.25% ABV · 136.5 Proof). 데일리샷 2,046,000원.",
+   "links": [
+    {
+     "url": "https://dailyshot.co/m/item/33122",
+     "platform": "데일리샷",
+     "rank": "",
+     "label": "데일리샷"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_3_7se",
+   "name": "NS 웨이트 프로틴 크런치 2kg",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 39800,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#웨이트프로틴",
+    "#프로틴",
+    "#단백질보충제",
+    "#NS프로틴",
+    "#크런치"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "NS 공식몰 웨이트 프로틴 크런치 2kg(쿠키바닐라). 50% 39,800원(정가 79,000원) · 배송비 3,000원(130,000원 이상 무료).",
+   "links": [
+    {
+     "url": "https://nsprotein.com/product/ns-%EC%9B%A8%EC%9D%B4%ED%8A%B8-%ED%94%84%EB%A1%9C%ED%8B%B4-%ED%81%AC%EB%9F%B0%EC%B9%98-2kg/290/",
+     "platform": "NS 프로틴 공식몰",
+     "rank": "1순위",
+     "label": "NS 웨이트 프로틴 크런치 2kg 39,800원(정가 79,000원 → 50% · 배송비 3,000원, 130,000원 이상 무료 · 01.02 확인)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_4_ysy",
+   "name": "순구름(Sungurum) 코튼캔디 크림 30ml (cotton candy cream)",
+   "cat": "사고 싶은 것",
+   "genre": "뷰티",
+   "price": 23500,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#스피큘크림",
+    "#순구름",
+    "#코튼캔디크림",
+    "#미백크림",
+    "#톤업크림"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "순구름 공식몰 코튼캔디 크림 30ml. 23,500원(정가 87,600원) · 배송비 3,000원(50,000원 이상 무료) · G마켓 26,510원. 미세 스피큘 톤업 크림.",
+   "links": [
+    {
+     "url": "https://sungurum.com/",
+     "platform": "순구름 공식몰",
+     "rank": "1순위",
+     "label": "순구름 공식몰 (상품 상세 직링크 미확인 · 01.02 접속)"
+    },
+    {
+     "url": "https://item.gmarket.co.kr/Item?goodscode=4690919246",
+     "platform": "G마켓",
+     "rank": "5순위",
+     "label": "G마켓 순구름 코튼캔디크림 cotton candy cream + 사은품증정 26,510원 쿠폰가(정가 27,900원 4%↓ · 배송비 3,000원)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_6_h9j",
+   "name": "CAICHEN 벽구멍메우기 못구멍메꾸기 못자국제거 프리미엄 퍼티 벽면보수제 (1세트)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 9520,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#벽면보수제",
+    "#퍼티",
+    "#못자국제거",
+    "#벽구멍",
+    "#셀프인테리어"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "CAICHEN 벽면보수제 프리미엄 퍼티 1세트. 쿠팡 9,520원(정가 19,800원) · 최저가 추적 7,920원. 못 구멍·벽구멍을 메우는 방수 퍼티.",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/9562548052",
+     "platform": "쿠팡",
+     "rank": "1순위",
+     "label": "쿠팡 CAICHEN 벽구멍메우기 못 구멍 메꾸기 못자국제거 벽면보수제 프리미엄 퍼티 방수 습기방지 간편사용, 1세트"
+    },
+    {
+     "url": "https://fallcent.com/product/dyG4auwFIkKS0BiRUH8nyr1oWZxQb5XA/",
+     "platform": "폴센트 최저가",
+     "rank": "5순위",
+     "label": "최저가 추적 사이트 7,920원 기록(01.02)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_7_x6w",
+   "name": "브로젝 +3CM 어깨 보정속옷 이너웨어",
+   "cat": "사고 싶은 것",
+   "genre": "의류",
+   "price": 32900,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#어깨보정속옷",
+    "#어깨뽕",
+    "#숄더패드",
+    "#브로젝",
+    "#이너웨어"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "브로젝 +3CM 어깨 보정속옷 이너웨어. 공식몰 32,900원(정가 39,800원, 쿠폰 시 30,900원) · 단품 무료배송 · 12/27~01/03 할인.",
+   "links": [
+    {
+     "url": "https://brojec.com/shop_view/?idx=5",
+     "platform": "브로젝 공식몰",
+     "rank": "1순위",
+     "label": "브로젝 +3CM 어깨 보정속옷 이너웨어 32,900원(쿠폰 사용 시 30,900원 · 단품 무료배송 · 1+1 6,000원·2+1 12,000원 즉시할인 · 12/27~01/03 할인전 · 01…"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_8_noe",
+   "name": "어네이즈(ANAZE) 센머리카라 8ml",
+   "cat": "사고 싶은 것",
+   "genre": "뷰티",
+   "price": 12500,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#센머리카라",
+    "#다운펌카라",
+    "#어네이즈",
+    "#헤어고정",
+    "#잔머리카라"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "어네이즈(ANAZE) 센머리카라 8ml. 헤메코랩 15,000원(쿠폰가 14,000원·무료배송) · W컨셉 13,000원(+배송비 2,500원) · 무신사 15,000원 · 11번가 15,900원. 옆머리·잔머리 고정 헤어 카라.",
+   "links": [
+    {
+     "url": "https://www.hemekolab.com/store/products/8989",
+     "platform": "헤메코랩",
+     "rank": "1순위",
+     "label": "헤메코랩 [어네이즈 / ANAZE] 센머리카라 — 헤메코랩 판매가 15,000원, 쿠폰적용가 14,000원(하나만 사도 무료배송 · 01.02 확인)"
+    },
+    {
+     "url": "https://www.wconcept.co.kr/Product/306725223",
+     "platform": "W컨셉",
+     "rank": "5순위",
+     "label": "W컨셉 어네이즈 센머리카라 8ml 13,000원(+배송비 2,500원)"
+    },
+    {
+     "url": "https://www.musinsa.com/products/4731132",
+     "platform": "무신사",
+     "rank": "",
+     "label": "무신사 15,000원"
+    },
+    {
+     "url": "https://www.11st.co.kr/products/9600798075",
+     "platform": "11번가",
+     "rank": "",
+     "label": "11번가 15,900원"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_9_956",
+   "name": "NS포대유청 웨이 프로틴 2kg",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 49800,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#포대유청",
+    "#유청단백질",
+    "#프로틴",
+    "#NS프로틴",
+    "#보충제"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "NS포대유청 웨이 프로틴 2kg. 공식몰 49,800원(정가 78,000원) · 배송비 3,000원(130,000원 이상 무료). 19가지 곡물 함유.",
+   "links": [
+    {
+     "url": "https://nsprotein.com/product/ns%ED%8F%AC%EB%8C%80%EC%9C%A0%EC%B2%AD-%EC%9B%A8%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%8B%B4-2kg/200/",
+     "platform": "NS 프로틴 공식몰",
+     "rank": "1순위",
+     "label": "NS포대유청 웨이 프로틴 2kg 49,800원(정가 78,000원 · 배송비 3,000원, 130,000원 이상 무료 · 01.02 확인)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_10_zf0",
+   "name": "라티티(LATITI) 스퀴즈핏 클린 폼",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 8700,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#스퀴즈핏",
+    "#라티티",
+    "#클린폼",
+    "#청소도구",
+    "#주방청소"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "라티티 스퀴즈핏 클린 폼. 공식몰 8,700원(정가 13,500원) · 배송비 3,500원(39,000원 이상 무료). 손잡이를 당겨 스펀지를 짜는 핸디형 청소 폼.",
+   "links": [
+    {
+     "url": "https://latiti.co.kr/shop_view/?idx=168",
+     "platform": "라티티 공식몰",
+     "rank": "1순위",
+     "label": "라티티 스퀴즈핏 클린 폼 8,700원(13,500원→35% · 배송비 3,500원, 39,000원 이상 무료 · 01.02 확인)"
+    },
+    {
+     "url": "https://latiti.co.kr/shop_view/?idx=1",
+     "platform": "라티티 공식몰",
+     "rank": "",
+     "label": "같은 상품 다른 판매 페이지(9,700원)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_12_4er",
+   "name": "WSF 그립테크 리프팅 헬스 스트랩 2p (블랙+레드)",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 16590,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#헬스스트랩",
+    "#리프팅스트랩",
+    "#그립테크",
+    "#WSF",
+    "#손목보호대"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "WSF 그립테크 리프팅 헬스 스트랩 2p(블랙+레드, 약 52cm). 쿠팡 16,590원(정가 18,590원). 당겨서 감는 그립형 스트랩.",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/7854328743",
+     "platform": "쿠팡",
+     "rank": "1순위",
+     "label": "쿠팡 WSF 그립테크 리프팅 헬스 스트랩 2p"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_13_cfo",
+   "name": "[NSXBUP] NS 크레아틴 에센셜 + 크레아틴 몬스터 600g 1+1",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 19800,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#크레아틴",
+    "#크레아틴모노하이드레이트",
+    "#NS크레아틴",
+    "#크레아틴몬스터",
+    "#헬스보충제"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "NS 크레아틴 에센셜 + 크레아틴 몬스터 600g 1+1. 공식몰 19,800원(정가 49,500원 · 개당 9,900원) · 배송비 3,000원(130,000원 이상 무료). 재입고 알림 표기 있어 품절 가능.",
+   "links": [
+    {
+     "url": "https://m.nsprotein.com/product/detail.html?product_no=420",
+     "platform": "NS 프로틴 공식몰",
+     "rank": "1순위",
+     "label": "[NSXBUP] NS 크레아틴 에센셜 + 크레아틴 몬스터 600g 1+1 19,800원(49,500원→60% · 배송비 3,000원, 130,000원 이상 무료 · 01.02 확인 · 페이지에…"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_14_0au",
+   "name": "Loezia Brow Stamp (로에지아 아이브로우 스탬프 키트)",
+   "cat": "사고 싶은 것",
+   "genre": "뷰티",
+   "price": 44000,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#아이브로우스탬프",
+    "#눈썹스탬프",
+    "#BrowStamp",
+    "#Loezia",
+    "#눈썹화장"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "로에지아(Loezia) 아이브로우 스탬프 키트. 44,000원(€29.99) · 톤 3종·스텐실 3종. 해외 사이트라 한국 배송·결제 통화 확인 필요.",
+   "links": [
+    {
+     "url": "https://loezia.com/products/kit-sourcils-loezia",
+     "platform": "Loezia 공식몰",
+     "rank": "1순위",
+     "label": "Loezia™ - The Perfect Brow in One Step"
+    },
+    {
+     "url": "https://loezia.com/en/products/kit-sourcils-loezia",
+     "platform": "Loezia 공식몰",
+     "rank": "1순위",
+     "label": "Loezia™ - The Perfect Brow in One Step (영문"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_15_cly",
+   "name": "NS 포대유청 WPC 1kg 스틱 (40포)",
+   "cat": "사고 싶은 것",
+   "genre": "헬스·건강",
+   "price": 64800,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#포대유청",
+    "#WPC",
+    "#스틱단백질",
+    "#NS프로틴",
+    "#간편단백질"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "NS 포대유청 WPC 1kg 스틱(40포, 초코향). 공식몰 64,800원(정가 92,500원) · 배송비 3,000원(130,000원 이상 무료). 재입고 알림 표기 있어 품절 가능.",
+   "links": [
+    {
+     "url": "https://m.nsprotein.com/product/detail.html?product_no=369",
+     "platform": "NS 프로틴 공식몰",
+     "rank": "1순위",
+     "label": "NS 포대유청 WPC 1kg 스틱 (40포) 64,800원(92,500원→30% · 배송비 3,000원, 130,000원 이상 무료 · 01.02 확인 · 페이지에 '재입고 알림' 표기 있어 품…"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_16_7r8",
+   "name": "DOOIT 원목 접이식 벽걸이 책상 80x60cm (1인용)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 99900,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#접이식책상",
+    "#벽걸이책상",
+    "#원목책상",
+    "#벽선반",
+    "#원룸가구"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "DOOIT 원목 접이식 벽걸이 책상(80×60cm, 1인용). 네이버 N+ 스토어 99,900원(정가 106,200원) · 품절임박 9개 · 무료배송.",
+   "links": [
+    {
+     "url": "https://ko.spsfurntiure.com/products/wall-mounted-foldable-desk-with-storage-shelf",
+     "platform": "SPS 가구",
+     "rank": "",
+     "label": "유사 상품 참고: 수납 선반형 원목 벽걸이 접이식 책상(최대 60kg)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_17_vwj",
+   "name": "음식물 거름망 스테인리스 강 싱크대 음식물 거치대 (실버, 1개)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 4290,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#음식물거름망",
+    "#싱크대거름망",
+    "#주방용품",
+    "#스테인리스",
+    "#음식물쓰레기"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "스테인리스 싱크대 음식물 거름망(실버, 1개). 쿠팡 4,290원(정가 18,990원).",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/9704803215",
+     "platform": "쿠팡",
+     "rank": "1순위",
+     "label": "쿠팡 음식물 거름망 스테인리스 강 싱크대 음식물 거치대(실버)"
+    },
+    {
+     "url": "https://www.coupang.com/vp/products/9581825629",
+     "platform": "쿠팡",
+     "rank": "",
+     "label": "다른 후보: ahomeone 백조 모양 싱크대 음식물 거치대"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_18_kf6",
+   "name": "오산횟집 (양양 손양면 · 섭국·섭장칼국수·섭해물전)",
+   "cat": "가보고 싶은 곳",
+   "genre": "맛집",
+   "price": 15000,
+   "kind": "place",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#맛집",
+    "#양양",
+    "#섭국",
+    "#섭장칼국수",
+    "#동호해변"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "양양 손양면·동호해변 근처 30년 전통 섭국 맛집. 매일 08:30~21:00(아침식사 가능) · 섭국 15,000원 · 섭해물전 15,000원 · 섭장칼국수 (중) 30,000원/(대) 50,000원 · 섭전 18,000원 · 오징어물회 20,000원. 섭은 강원도 방언으로 자연산 홍합.",
+   "links": [
+    {
+     "url": "https://m.place.naver.com/restaurant/11726718/home",
+     "platform": "네이버 플레이스",
+     "rank": "",
+     "label": "네이버 플레이스"
+    },
+    {
+     "url": "https://tour.yangyang.go.kr/pub/yyfood.do",
+     "platform": "양양관광 공식",
+     "rank": "",
+     "label": "양양관광 섭국 맛집 목록"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_19_wkj",
+   "name": "맛꾼 압도적인 가성비 도가니탕 1.5kg (3인분)",
+   "cat": "사고 싶은 것",
+   "genre": "식품",
+   "price": 8900,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#도가니탕",
+    "#보양식",
+    "#국물요리",
+    "#간편식",
+    "#맛꾼"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "맛꾼 도가니탕 1.5kg(3인분). 47% 8,900원(정가 16,900원). 1.5kg 3인분 사골 도가니탕 가정간편식 · 상품 직링크 미확인.",
+   "links": []
+  },
+  {
+   "id": "w_mye98ij8_20_5jl",
+   "name": "다름 X 푸드시터 (Food Sitter) 멀티슬라이서",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 0,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#푸드시터",
+    "#멀티슬라이서",
+    "#채칼",
+    "#다지기",
+    "#만능채칼"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "다름 × 푸드시터 무선 멀티 슬라이서(전동 채칼·다지기·거품기). 공구는 12/01~12/06 완전품절 · 공식몰 2세대 플러스 79,000원 · 쿠팡 78,850원대(다크그레이).",
+   "links": [
+    {
+     "url": "https://www.foodsitter.com/product/%ED%91%B8%EB%93%9C%EC%8B%9C%ED%84%B0-%EB%AC%B4%EC%84%A0-%EB%8B%A4%EC%9A%A9%EB%8F%84-%EC%A0%84%EB%8F%99-%EC%B1%84%EC%B9%BC-%EB%8B%A4%EC%A7%80%EA%B8%B0-%EB%A9%80%ED%8B%B0-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%84%9C-2%EC%84%B8%EB%8C%80/11/category/29/display/1/",
+     "platform": "푸드시터 공식몰",
+     "rank": "2순위",
+     "label": "푸드시터 무선 다용도 전동 채칼 다지기 멀티 슬라이서 2세대 플러스 79,000원"
+    },
+    {
+     "url": "https://www.coupang.com/vp/products/7706054332",
+     "platform": "쿠팡",
+     "rank": "3순위",
+     "label": "푸드시터 무선 다용도 채칼 다지기"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_21_5di",
+   "name": "양양 맛골 (손양면 · 섭국·섭전·꼬막비빔밥)",
+   "cat": "가보고 싶은 곳",
+   "genre": "맛집",
+   "price": 14000,
+   "kind": "place",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#맛집",
+    "#양양",
+    "#섭국",
+    "#꼬막비빔밥",
+    "#동호해변"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "양양 손양면·동호해변 근처 오션뷰 섭국·섭전·꼬막비빔밥 맛집. 월·수~일 09:00~15:00(라스트오더 14:30) · 화요일 휴무 · 섭국 14,000원 · 꼬막비빔밥 14,000원 · 문어닭곰탕 15,000원 · 섭전 20,000원 · 섭장칼국수 10,000원.",
+   "links": [
+    {
+     "url": "https://tour.yangyang.go.kr/pub/yyfood.do",
+     "platform": "양양관광 공식",
+     "rank": "",
+     "label": "양양관광 섭국 맛집 목록"
+    },
+    {
+     "url": "https://reviewade.com/restaurant/573895",
+     "platform": "리뷰에이드",
+     "rank": "",
+     "label": "메뉴·영업시간 정리"
+    },
+    {
+     "url": "https://m.blog.naver.com/minglory/222908976908",
+     "platform": "네이버 블로그",
+     "rank": "",
+     "label": "네이버 블로그 후기"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_22_pwa",
+   "name": "JS리빙(JSLiving) 원목 1인 접이식 식탁 테이블 벽고정 벽선반 (우드, 600mm)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 30800,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#접이식테이블",
+    "#벽걸이테이블",
+    "#원목테이블",
+    "#JS리빙",
+    "#원룸가구"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "JS리빙 원목 1인 접이식 식탁 테이블(우드, 600mm). 쿠팡 30,800원(정가 49,800원) · 타이밍 40,830원 · 오늘의집 35,400원(동일 상품 여부 미확인).",
+   "links": [
+    {
+     "url": "https://timing.im/product/mwtGvQ6igca0jsAXP7Kgf2bz6pcGAZLOl-8iZuHeHM4",
+     "platform": "타이밍(쿠팡 가격추적)",
+     "rank": "",
+     "label": "타이밍(쿠팡 가격추적) JS리빙 원목 접이식 벽선반 테이블 40,830원"
+    },
+    {
+     "url": "https://store.ohou.se/goods/3625137",
+     "platform": "오늘의집",
+     "rank": "5순위",
+     "label": "오늘의집 JS리빙 노트북 거실 사이드 테이블 접이식 미니 벽걸이 책상(우드/원목) 35,400원(49,800원→28% · 무료배송 · 동일 상품 여부 미확인)"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_24_54z",
+   "name": "신선한 시즌남 만들기 멀티쿡 스텐레스 5중날 허브 채칼 쪽파가위 (7x19cm, 1세트)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 6890,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#쪽파가위",
+    "#허브채칼",
+    "#5중날가위",
+    "#멀티쿡",
+    "#주방가위"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "멀티쿡 스텐레스 5중날 허브 채칼 쪽파가위(7×19cm, 1세트). 쿠팡 6,890원(정가 13,000원) · 타이밍 현재가 8,980원 · G마켓·옥션 17,390원. 채칼가위+청소솔 구성, 채 두께 3mm.",
+   "links": [
+    {
+     "url": "https://timing.im/product/4QarM_0OadE6oFXG42Guy-oQyyurAezk9RHN21vYqEE",
+     "platform": "타이밍(쿠팡 가격추적)",
+     "rank": "1순위",
+     "label": "쿠팡 멀티쿡 스텐레스 5중날 허브 채칼 쪽파가위 — 직링크 미확인 · 타이밍(쿠팡 현재가 8,980원 · 판매자로켓 · ★3.3 리뷰 27)"
+    },
+    {
+     "url": "https://smartstore.naver.com/main/products/13983201239",
+     "platform": "네이버 스마트스토어",
+     "rank": "",
+     "label": "다른 판매처: G마켓·옥션 17,390원 · 신핑무역 17,760원(직링크 미확인) · 네이버 스마트스토어 동일명 상품"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_25_dhv",
+   "name": "제이앤코지 전자레인지 사용가능한 일회용 랩 접시 그릇 커버 음식 보관 포장랩 100개입",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 3680,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#일회용랩",
+    "#그릇커버",
+    "#랩커버",
+    "#주방용품",
+    "#전자레인지커버"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "제이앤코지 전자레인지용 일회용 랩 그릇 커버 100개입. 쿠팡 3,680원(정가 8,480원) · 무료배송.",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/9747797927",
+     "platform": "쿠팡",
+     "rank": "1순위",
+     "label": "쿠팡 제이앤코지 전자레인지 사용가능한 일회용 랩 접시 그릇 커버 음식 보관 포장랩 100개입"
+    }
+   ]
+  },
+  {
+   "id": "w_mye98ij8_27_vqo",
+   "name": "2026 최신형 독일 기술 항균 밀착 신선보관 커버 식품용 탄력 랩 다용도 그릇 덮개 400개장 (프리사이즈)",
+   "cat": "사고 싶은 것",
+   "genre": "생활",
+   "price": 10780,
+   "kind": "product",
+   "status": "open",
+   "rating": 0,
+   "highlight": false,
+   "tags": [
+    "#신선보관커버",
+    "#그릇덮개",
+    "#주방커버",
+    "#일회용커버",
+    "#항균커버"
+   ],
+   "created": "2027-01-02",
+   "updated": "2027-01-02",
+   "desc": "항균 밀착 신선보관 커버 400매(프리사이즈·투명). 쿠팡 10,780원(정가 13,600원) · 무료배송. 밀착 탄력 랩 형태의 그릇 덮개.",
+   "links": [
+    {
+     "url": "https://www.coupang.com/vp/products/9708299670",
+     "platform": "쿠팡",
+     "rank": "1순위",
+     "label": "쿠팡 2026 최신형 독일 기술 항균 밀착 신선보관 커버 … 400개장"
     }
    ]
   }
