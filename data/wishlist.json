@@ -1,15 +1,17 @@
 {
- "generatedAt": "2027-01-01T02:00:27+09:00",
- "generatedLabel": "2027-01-01 02:00 KST",
+ "generatedAt": "2027-01-02T12:09:56+09:00",
+ "generatedLabel": "2027-01-02 12:09 KST",
  "sourceName": "일정 기록 · 정보 수집 · 위시리스트",
  "counts": {
-  "items": 74,
-  "links": 114,
-  "uniqueUrls": 111,
-  "itemsWithLinks": 68,
+  "liveItems": 73,
+  "duplicates": 6,
+  "items": 67,
+  "links": 104,
+  "uniqueUrls": 102,
+  "itemsWithLinks": 61,
   "itemsWithoutLinks": 6,
-  "open": 64,
-  "done": 7,
+  "open": 59,
+  "done": 5,
   "ignored": 3,
   "rated": 0
  },
@@ -100,18 +102,12 @@
   "https://smartstore.naver.com/ljhjg20191011/products/13740061168",
   "https://smartstore.naver.com/gooselabel/products/13830203566",
   "https://www.coupang.com/vp/products/8545055452",
-  "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
-  "https://smartstore.naver.com/ljhjg20191011",
-  "https://store.kakao.com/52001314/products/814744434",
-  "https://www.11st.co.kr/products/8749041879",
   "https://prod.danawa.com/info/?pcode=36346454",
   "https://price.enuri.com/catalog/119461661",
   "https://www.trenbe.com/product/70660779",
   "https://web.croket.co.kr/seller/product/665418c5c24488828a2207f6",
   "https://kr.poizon.com/product/burberry-long-coat-578294402",
   "https://smartstore.naver.com/s_sajangmall",
-  "https://m.blog.naver.com/kkangyong1/224484863434",
-  "https://m.place.naver.com/place/1170663310",
   "https://www.meditherapy.co.kr/product/11-%ED%8A%B9%EB%B3%84-%ED%98%9C%ED%83%9D-100-%ED%99%98%EB%B6%88-%EA%B0%80%EB%8A%A5-%F0%9F%92%9A-%ED%8F%AC%EB%8B%88-pick-%F0%9F%92%9A-%ED%8F%AC%EC%8E%84%EB%9D%BC-%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%B8%94%EB%9F%AC-%EC%84%B8%EB%9F%BC/2232/",
   "https://item.gmarket.co.kr/Item?goodscode=4907226690",
   "https://sanitarium.co.kr/product/%EC%9E%90%EC%82%AC%EB%AA%B0-%EB%8B%A8%EB%8F%85-event-%EC%9C%84%ED%8A%B8%EB%B9%85%EC%8A%A4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-12kg/38/category/1/display/2/?icid=MAIN.product_listmain_1",
@@ -121,10 +117,7 @@
   "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1350270",
   "https://kr.hprt.com/Product/Mini-A4-Printer-MT610-MT610-Pro.html",
   "https://dailyshot.co/m/item/33122",
-  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189",
-  "https://smartstore.naver.com/ljhjg20191011/products/12749923099",
-  "https://m.blog.naver.com/rhsoojin/224423815658",
-  "https://smartstore.naver.com/s_sajangmall/products/13826858234"
+  "https://www.coupang.com/vp/products/9286248193?itemId=27498350845&vendorItemId=95860797189"
  ],
  "items": [
   {
@@ -1770,70 +1763,6 @@
    ]
   },
   {
-   "id": "w_my77oonw_0_388",
-   "name": "유니클로 웜이지팬츠 남성 (다리길이 70cm·짧은기장, 33 KHAKI · MEN M)",
-   "cat": "사고 싶은 것",
-   "genre": "의류",
-   "price": 49900,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#겨울바지",
-    "#패션"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-28",
-   "desc": "웜이지팬츠 남성(다리길이 70cm·짧은기장, 33 KHAKI, MEN M). 49,900원(정상 59,900원) · 품번 E487263.",
-   "links": [
-    {
-     "url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
-     "platform": "유니클로",
-     "rank": "1순위",
-     "label": "UNIQLO KR 남성 웜이지팬츠(다리길이70cm·짧은기장) 33 KHAKI 49,900원(제품 번호 487263 · 12/28 확인)"
-    }
-   ]
-  },
-  {
-   "id": "w_my77oonw_1_5sk",
-   "name": "량진희닭발 레몬무뼈닭발 냉채 500g (자윤식품)",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 19190,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#닭발",
-    "#안주"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-28",
-   "desc": "량진희닭발 레몬무뼈닭발 냉채 500g(자윤식품). 네이버 쇼핑 20,370원대 · 톡딜 19,900원~.",
-   "links": [
-    {
-     "url": "https://smartstore.naver.com/ljhjg20191011",
-     "platform": "네이버 스마트스토어",
-     "rank": "1순위",
-     "label": "네이버 스마트스토어 량진희정과(자윤식품 공식 스토어) — 상품 상세 직링크 미확인(12/28 네이버 접속 차단). 스토어"
-    },
-    {
-     "url": "https://store.kakao.com/52001314/products/814744434",
-     "platform": "카카오 선물하기",
-     "rank": "5순위",
-     "label": "톡딜(닭고기몰) 량진희 레몬무뼈닭발 냉채 500g 19,900원~(정가 34,900원 42%↓ · 최대혜택가 19,400원 · 리뷰 28)"
-    },
-    {
-     "url": "https://www.11st.co.kr/products/8749041879",
-     "platform": "11번가",
-     "rank": "5순위",
-     "label": "11번가 자윤식품 량진희 레몬무뼈닭발 냉채 1kg 1봉 55,430원(12/27)"
-    }
-   ]
-  },
-  {
    "id": "w_my77oonw_2_5p9",
    "name": "버버리 남성 햄스테드(HAMPSTEAD) 트렌치 코트 SISAL 80678551",
    "cat": "사고 싶은 것",
@@ -1906,38 +1835,6 @@
      "platform": "네이버 스마트스토어",
      "rank": "1순위",
      "label": "네이버 스마트스토어 송사장스토어 — 상품 상세 직링크 미확인(12/28 네이버 접속 차단). 스토어"
-    }
-   ]
-  },
-  {
-   "id": "w_my77oonx_4_e5g",
-   "name": "성심당 롯데백화점 대전점 — 김치찹쌀주먹밥 (3,500원)",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 3500,
-   "kind": "product",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#주먹밥",
-    "#베이커리"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-31",
-   "desc": "성심당 롯데백화점 대전점 김치찹쌀주먹밥 3,500원. 매일 08:00~22:00, 매시간 정각 판매·줄서기 있음.",
-   "links": [
-    {
-     "url": "https://m.blog.naver.com/kkangyong1/224484863434",
-     "platform": "네이버 블로그",
-     "rank": "1순위",
-     "label": "강용팔의 먹을 끼니? 후기 글"
-    },
-    {
-     "url": "https://m.place.naver.com/place/1170663310",
-     "platform": "네이버 플레이스",
-     "rank": "",
-     "label": "[지도·매장] 네이버 지도 성심당 롯데백화점 대전점(플레이스 1170663310)"
     }
    ]
   },
@@ -2130,32 +2027,6 @@
    ]
   },
   {
-   "id": "w_mybqod7h_0_snr",
-   "name": "유니클로 웜이지팬츠(다리길이70cm·짧은기장) 487263 · 33 KHAKI / MEN M",
-   "cat": "사고 싶은 것",
-   "genre": "의류",
-   "price": 49900,
-   "kind": "쇼핑",
-   "status": "done",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#겨울바지",
-    "#패션"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "유니클로 웜이지팬츠(다리길이 70cm·짧은 기장), 33 KHAKI / MEN M · 품번 487263. 49,900원(정가 59,900원 · 2026/12/22 가격인하).",
-   "links": [
-    {
-     "url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
-     "platform": "유니클로",
-     "rank": "",
-     "label": "유니클로"
-    }
-   ]
-  },
-  {
    "id": "w_mybqod7h_1_tue",
    "name": "조지 T. 스태그(George T. Stagg) 켄터키 스트레이트 버번 위스키 750ml",
    "cat": "사고 싶은 것",
@@ -2204,85 +2075,6 @@
      "platform": "쿠팡",
      "rank": "",
      "label": "쿠팡"
-    }
-   ]
-  },
-  {
-   "id": "w_mybqod7i_3_39m",
-   "name": "량진희 레몬무뼈닭발 냉채 500g (자윤식품)",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 19190,
-   "kind": "쇼핑",
-   "status": "done",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#닭발",
-    "#안주"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "량진희 레몬무뼈닭발 냉채 500g(자윤식품). 쿠팡 19,190원(정가 25,000원 · 무료배송) · 네이버 공식몰 20,370~23,870원.",
-   "links": [
-    {
-     "url": "https://smartstore.naver.com/ljhjg20191011/products/12749923099",
-     "platform": "네이버 스마트스토어",
-     "rank": "",
-     "label": "네이버 스마트스토어"
-    }
-   ]
-  },
-  {
-   "id": "w_mybqod7i_4_wcb",
-   "name": "성심당 김치찹쌀주먹밥 (롯데백화점 대전점)",
-   "cat": "가보고 싶은 곳",
-   "genre": "맛집",
-   "price": 2500,
-   "kind": "맛집",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#맛집",
-    "#주먹밥",
-    "#베이커리"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "성심당 김치찹쌀주먹밥(롯데백화점 대전점 1층). 2,500원 · 매일 08:00~22:00 · 매시간 정각 출시 · 1인 5개 제한.",
-   "links": [
-    {
-     "url": "https://m.blog.naver.com/rhsoojin/224423815658",
-     "platform": "네이버 블로그",
-     "rank": "",
-     "label": "네이버 블로그"
-    }
-   ]
-  },
-  {
-   "id": "w_mybqod7i_5_ei6",
-   "name": "송사장 직화무뼈닭발 200g × 3봉",
-   "cat": "사고 싶은 것",
-   "genre": "식품",
-   "price": 22410,
-   "kind": "쇼핑",
-   "status": "open",
-   "rating": 0,
-   "highlight": false,
-   "tags": [
-    "#닭발",
-    "#안주"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01",
-   "desc": "송사장 직화무뼈닭발 200g × 3봉(600g). 네이버 스토어 22,410원(정상가 24,900원 · 무료배송).",
-   "links": [
-    {
-     "url": "https://smartstore.naver.com/s_sajangmall/products/13826858234",
-     "platform": "네이버 스마트스토어",
-     "rank": "",
-     "label": "네이버 스마트스토어"
     }
    ]
   }
